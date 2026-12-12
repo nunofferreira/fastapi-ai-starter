@@ -1,0 +1,25 @@
+# Keep the build context small and free of secrets. README.md and LICENSE stay: the
+# package metadata in pyproject.toml references them.
+.git
+.github
+.venv
+**/__pycache__
+**/*.py[cod]
+.mypy_cache
+.pytest_cache
+.ruff_cache
+.coverage
+.coverage.*
+coverage.xml
+htmlcov
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+tests
+Dockerfile
+docker-compose.yml
+.dockerignore
