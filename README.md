@@ -407,6 +407,13 @@ pair well with this template:
   [hosting for AI backends](https://devtools-hub-2se.pages.dev/compare/ai-app-hosting) and
   [serverless Postgres](https://devtools-hub-2se.pages.dev/compare/serverless-databases).
 
+## Related Tools & Workflow Packs
+
+- [Interactive LLM API Cost Calculator](https://devtools-hub-2se.pages.dev/calculators/llm-api-cost) — Compare token pricing and estimate monthly inference spend across frontier and open models.
+- [Vector Search for RAG Guide](https://devtools-hub-2se.pages.dev/guides/vector-search-for-rag) — Architecture patterns, chunking trade-offs, and hybrid retrieval benchmarks.
+- [Backend API & SDK Prompt Pack](https://devtools-hub-2se.pages.dev/kits/backend-api-prompt-pack) — 130 schema-validated prompt workflows for FastAPI, .NET 10, OpenAPI contracts, and Fern SDK generation.
+- [AI Agent & MCP Engineering Pack](https://devtools-hub-2se.pages.dev/kits/ai-agent-mcp-prompt-pack) — 100 multi-step workflows for tool hardening, eval CI, observability, and agent security.
+
 ## License
 
 [MIT](LICENSE)
